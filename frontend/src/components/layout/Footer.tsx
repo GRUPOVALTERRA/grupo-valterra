@@ -50,7 +50,7 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/70">
-              Patrimonio, confianza y futuro. Compra, venta y alquiler de propiedades premium en
+              Mostramos futuros posibles. Compra, venta y alquiler de propiedades premium en
               Entre Ríos, Corrientes, Chaco y Misiones.
             </p>
             <div className="mt-6 space-y-2.5 text-sm text-white/80">
