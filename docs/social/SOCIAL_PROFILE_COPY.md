@@ -9,13 +9,13 @@ y "Atención con cita previa por WhatsApp". Email administrativo: grupovalterras
 - **Eslogan:** Soluciones Inmobiliarias del Litoral
 - **Categoría:** Agencia inmobiliaria
 - **CTA / sitio:** https://www.grupovalterra.com.ar
-- **Teléfono / WhatsApp:** +54 9 379 515-9096
+- **Teléfono / WhatsApp:** +54 9 379 465-6610
 
 ## Bio corta (Instagram ≤150, X ≤160, TikTok ≤80 — recortar según plataforma)
 
 🏡 Soluciones Inmobiliarias del Litoral
 📍 Entre Ríos | Corrientes | Chaco | Misiones
-📲 +54 9 379 515-9096
+📲 +54 9 379 465-6610
 
 ## Bio extendida (Facebook "Acerca de", LinkedIn)
 
@@ -23,7 +23,7 @@ Soluciones Inmobiliarias del Litoral 🏡
 Compra, venta, alquiler y alquiler temporal de propiedades en Entre Ríos, Corrientes,
 Chaco y Misiones. Asesoramiento personalizado para inversiones inmobiliarias.
 📍 Corrientes Capital, Argentina · Atención con cita previa por WhatsApp
-📞 +54 9 379 515-9096
+📞 +54 9 379 465-6610
 🌐 https://www.grupovalterra.com.ar
 
 ## Texto institucional (descripciones largas)

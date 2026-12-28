@@ -25,8 +25,8 @@ const COLUMNS = [
     title: "Contacto",
     links: [
       { href: "/#contacto", label: "Escribinos" },
-      { href: "https://wa.me/5493795159096", label: "WhatsApp" },
-      { href: "tel:+5493795159096", label: "+54 9 379 515-9096" },
+      { href: "https://wa.me/5493794656610", label: "WhatsApp" },
+      { href: "tel:+5493794656610", label: "+54 9 379 465-6610" },
     ],
   },
 ];
@@ -58,9 +58,9 @@ export function Footer() {
                 <span className="text-[#C9A86A]">📍</span>
                 <span>Corrientes Capital, Argentina · Atención con cita previa por WhatsApp</span>
               </div>
-              <a href="tel:+5493795159096" className="flex items-center gap-2.5 hover:text-[#C9A86A]">
+              <a href="tel:+5493794656610" className="flex items-center gap-2.5 hover:text-[#C9A86A]">
                 <span className="text-[#C9A86A]">📞</span>
-                +54 9 379 515-9096
+                +54 9 379 465-6610
               </a>
               {/*
                 S16-SOCIAL — casilla administrativa confirmada por el dueño
@@ -71,7 +71,7 @@ export function Footer() {
                 grupovalterraservinmob@gmail.com
               </a>
               <WaLink
-                href="https://wa.me/5493795159096"
+                href="https://wa.me/5493794656610"
                 source="footer"
                 className="flex items-center gap-2.5 hover:text-[#C9A86A]"
               >
