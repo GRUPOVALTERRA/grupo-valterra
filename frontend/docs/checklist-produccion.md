@@ -15,7 +15,7 @@ Lista de verificación final antes y después de deployar.
 - [ ] `[REQ]` `.env.local` configurado con valores reales
 - [ ] `[REQ]` Smoke test local: form → leads → admin → ver lead persistente
 - [ ] Brand kit verificado en homepage (logo isotipo + descriptor correcto)
-- [ ] Datos comerciales correctos en Footer (Catamarca 1365 · +54 9 379 515-9096)
+- [ ] Datos comerciales correctos en Footer (Catamarca 1365 · +54 9 379 465-6610)
 
 ---
 

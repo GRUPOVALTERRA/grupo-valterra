@@ -165,7 +165,7 @@ Desde tu celular (Safari iPhone preferido):
 
 - [ ] Abrir `https://<dominio>/`
 - [ ] Verificar navbar fixed + hamburguesa abre drawer
-- [ ] Tap en propiedad → WhatsApp directo a +54 9 379 515-9096
+- [ ] Tap en propiedad → WhatsApp directo a +54 9 379 465-6610
 - [ ] Tap en ContactSection → completar form → recibir success
 - [ ] Volver a desktop → abrir `https://<dominio>/admin/leads`
 - [ ] Login por magic link → ver el lead recién creado del mobile

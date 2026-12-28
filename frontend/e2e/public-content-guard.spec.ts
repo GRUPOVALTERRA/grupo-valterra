@@ -82,8 +82,8 @@ test.describe("S14-B — contacto", () => {
 
   test("se conservan canales verificables (teléfono y WhatsApp)", () => {
     const footer = readFileSync(join(SRC, "components/layout/Footer.tsx"), "utf8");
-    expect(footer).toContain("tel:+5493795159096");
-    expect(footer).toContain("wa.me/5493795159096");
+    expect(footer).toContain("tel:+5493794656610");
+    expect(footer).toContain("wa.me/5493794656610");
   });
 });
 

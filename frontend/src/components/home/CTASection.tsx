@@ -75,7 +75,7 @@ export function CTASection() {
                 Respuesta rápida por WhatsApp. Sin formularios largos.
               </p>
               <WaLink
-                href="https://wa.me/5493795159096"
+                href="https://wa.me/5493794656610"
                 source="cta-home"
                 className="mt-5 inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg border-2 border-white px-5 text-sm font-semibold text-white transition-all hover:bg-white hover:text-[#0A2342]"
               >
