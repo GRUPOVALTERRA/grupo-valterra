@@ -30,7 +30,7 @@ const SITE = {
   name: "Grupo Valterra",
   fullName: "Grupo Valterra · Soluciones Inmobiliarias del Litoral",
   description:
-    "Soluciones Inmobiliarias del Litoral. Compra, venta, alquiler e inversión de propiedades premium en Entre Ríos, Corrientes, Chaco y Misiones. Patrimonio, confianza y futuro.",
+    "Soluciones Inmobiliarias del Litoral. Compra, venta, alquiler e inversión de propiedades premium en Entre Ríos, Corrientes, Chaco y Misiones. Mostramos futuros posibles.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   locale: "es_AR",
   ogImage: "/brand/og-default.jpg",
